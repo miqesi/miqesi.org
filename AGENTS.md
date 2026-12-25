@@ -142,6 +142,7 @@ A few keys in `config.yaml` change behavior in ways an agent will otherwise trip
 | `params.legal.license` | CC BY-NC-SA 4.0 | Footer content-license link |
 | `params.team.page_title` | `Team` | Team section heading |
 | `menu.nav` | five `pageRef` entries | Subpath-aware menu; no hardcoded URLs |
+| `timeZone` | `UTC` | Interpret dates without an explicit offset as UTC |
 | `markup.asciidocExt.preserveTOC` | `true` | `:toc:` renders |
 | `security.exec.allow` | includes `^asciidoctor$` | Required for `.adoc` builds |
 
@@ -152,7 +153,7 @@ A few keys in `config.yaml` change behavior in ways an agent will otherwise trip
 
 - `.github/workflows/hugo.yaml` runs on every push, every pull request, and `workflow_dispatch`.
 - There is no `schedule` trigger, so a future-dated post will not appear until a push or a manual run.
-- The `build` job installs Hugo `0.169.0`, Dart Sass `1.108.1`, and Asciidoctor, then runs `hugo --gc --minify` with `HUGO_ENVIRONMENT=production` and `TZ=America/New_York`.
+- The `build` job installs Hugo `0.169.0`, Dart Sass `1.108.1`, and Asciidoctor, then runs `hugo --gc --minify` with `HUGO_ENVIRONMENT=production` and `TZ=UTC`.
 - The `deploy` job is gated to `refs/heads/main`; it shows as skipped on pull requests, which is expected noise.
 - `--baseURL` is injected from the Pages configuration; never hardcode a deployment URL in `config.yaml`.
 - GitHub Pages serves the site at the custom domain `miqesi.org`, with HTTPS enforced.

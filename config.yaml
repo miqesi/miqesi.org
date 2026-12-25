@@ -12,6 +12,7 @@ title: Miqësi
 baseURL: https://miqesi.org/
 theme: toph
 locale: en-us
+timeZone: UTC
 enableEmoji: true
 enableGitInfo: true
 enableRobotsTXT: false
