@@ -9,8 +9,8 @@ This file covers the site, including its editorial policy, taxonomy decisions, a
 - The site deploys to GitHub Pages at `https://miqesi.org/`.
 - All content is licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), and `LICENSE.txt` holds that license text.
 - The Toph theme is licensed MPL-2.0, and the submodule carries its own `LICENSE.txt`.
-- Hugo `0.169.0` extended is pinned locally and in CI; the theme requires at least `0.166.0`.
-- The site is early-stage: the blog has no posts, and the homepage still reads "Coming soon…".
+- The [Pages workflow](.github/workflows/hugo.yaml) pins Hugo; `themes/toph/theme.toml` declares the theme's minimum supported version.
+- The homepage introduces Miqësi, About contains the founding story, and the blog has no posts yet.
 
 ## Two-Repository Architecture
 
@@ -57,22 +57,21 @@ Write each artifact once; `/tmp` is RAM-backed, so do not mirror the same file t
 
 ```text
 content/
-├── _index.en.adoc                     layout: biography; "Coming soon…" body
+├── _index.en.adoc                     layout: biography; introduction and pronunciation
+├── about/_index.en.adoc               vision, mission, and founding story
 ├── blog/_index.en.md                  introduction and meta description; no posts yet
 ├── categories/{footer,projects,team}/_index.md
 ├── footer/_index.md                   hide_sitemap: true
-├── footer/1-conservancy-sustainer.adoc
 ├── projects/_index.md                 hide_sitemap: true
-├── projects/01-example.en.md
-└── team/                              seven member profiles plus _index.en.md
+└── team/                              member profiles plus _index.en.md
 ```
 
 - Blog posts, when they exist, live at `content/blog/YYYY/MM/slug.en.md` or `.en.adoc`, as documented in `CONTRIBUTING.md`.
 - The URL comes from the path and the optional `slug`; the archive groups posts by `date`, not by folder.
 - Team pages are ordered by `weight` (`10`–`70`), carry `categories: ["team"]`, and set `hide_sitemap: true`.
-- Only `content/team/justin.en.md` has a `photo`, and it is a remote URL under `jwheel.org`; the other six have no photo.
 - `projects/` and `footer/` are structural sections: their section pages and taxonomy-term pages each need `hide_sitemap: true` because the theme's sitemap template reads the key per page.
 - The homepage `content/_index.en.adoc` must keep `layout: biography`; without it Hugo silently renders a plain list of regular pages.
+- About uses a section with `layout: single` so it renders as a standalone page without entering the homepage RSS feed.
 - Do not set `weight` on a blog post; posts sort by date.
 - Do not set `hide_sitemap: true` on a blog post; the archive filters those pages out.
 
@@ -141,7 +140,7 @@ A few keys in `config.yaml` change behavior in ways an agent will otherwise trip
 | `params.images` | `/pages/logo.png` | OpenGraph and JSON-LD image |
 | `params.legal.license` | CC BY-NC-SA 4.0 | Footer content-license link |
 | `params.team.page_title` | `Team` | Team section heading |
-| `menu.nav` | five `pageRef` entries | Subpath-aware menu; no hardcoded URLs |
+| `menu.nav` | multiple `pageRef` entries | Subpath-aware menu; no hardcoded URLs |
 | `timeZone` | `UTC` | Interpret dates without an explicit offset as UTC |
 | `markup.asciidocExt.preserveTOC` | `true` | `:toc:` renders |
 | `security.exec.allow` | includes `^asciidoctor$` | Required for `.adoc` builds |
@@ -153,7 +152,7 @@ A few keys in `config.yaml` change behavior in ways an agent will otherwise trip
 
 - `.github/workflows/hugo.yaml` runs on every push, every pull request, and `workflow_dispatch`.
 - There is no `schedule` trigger, so a future-dated post will not appear until a push or a manual run.
-- The `build` job installs Hugo `0.169.0`, Dart Sass `1.108.1`, and Asciidoctor, then runs `hugo --gc --minify` with `HUGO_ENVIRONMENT=production` and `TZ=UTC`.
+- The `build` job installs the pinned Hugo and Dart Sass versions and Asciidoctor, then runs `hugo --gc --minify` with `HUGO_ENVIRONMENT=production` and `TZ=UTC`.
 - The `deploy` job is gated to `refs/heads/main`; it shows as skipped on pull requests, which is expected noise.
 - `--baseURL` is injected from the Pages configuration; never hardcode a deployment URL in `config.yaml`.
 - GitHub Pages serves the site at the custom domain `miqesi.org`, with HTTPS enforced.
@@ -186,7 +185,7 @@ echo $?
 ```
 
 - The build must exit `0` with no `WARN` or `ERROR` lines at default log level.
-- A clean build produces exactly five sitemap URLs: `/`, `/blog/`, `/categories/`, `/tags/`, and `/team/`.
+- A clean build produces six sitemap URLs before any blog posts are added: `/`, `/about/`, `/blog/`, `/categories/`, `/tags/`, and `/team/`.
 - Verify metadata as well as the visible page:
 
 ```bash
@@ -261,7 +260,6 @@ git add <path> && git commit --edit --file=/tmp/agents/opencode/commit-<name>.tx
 - **Person schema for an organization**: the theme emits `@type: Person`, and its `familyName` regex is ASCII-only, so "Miqësi" currently degrades to `"si"`.
   Both need a site-level override or an upstream theme change.
 - **6.0 MiB social image**: `og:image` points at the original PNG; this is accepted, so do not re-encode it during unrelated work.
-- **Remote third-party assets**: Justin's team photo and the Conservancy badge are hotlinks that can change without notice.
 - **Theme deprecation notice**: `hugo --logLevel info` prints one `.Param "title"` deprecation from a theme template.
 - **No scheduled rebuilds**: future-dated posts need a push or a manual `workflow_dispatch`.
 - **Dart Sass installed but unused**: `css.Build` handles the CSS; the CI install is deliberate parity, not a bug.
