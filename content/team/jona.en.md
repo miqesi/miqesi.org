@@ -5,7 +5,7 @@ weight: 20
 date: 2026-05-20
 hide_sitemap: true
 categories: ["team"]
-photo: "https://github.com/jonatoni/jonatoni/blob/main/Jona_profilepic.jpg"
+photo: "https://github.com/jonatoni/jonatoni/blob/main/Jona_profilepic.jpg?raw=true"
 role: Core Organizer & Community Advocate
 title_text: Photo of Jona Azizaj
 years: "2024 - present"
