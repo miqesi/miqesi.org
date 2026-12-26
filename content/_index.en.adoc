@@ -2,6 +2,26 @@
 layout: biography
 ---
 
-== Coming soon…
+Miqësi brings people who use, build, and maintain open source software together around one question: how can we make the technology people rely on accessible to everyone?
 
-Check back soon for more about Project Miqësi.
+// TODO: Point "Get updates" to the subscription page when Wilfried's forms are ready.
+link:++{{< relref "/about" >}}++[Meet Miqësi] · link:/[Get updates]
+
+
+[[name]]
+== The name
+
+pass:[<span lang="sq">Miqësi</span>] (roughly “mee-chuh-SEE”) means friendship in Albanian.
+// TODO: Add a locally recorded Albanian pronunciation of Miqësi.
+// Keep the written pronunciation and meaning alongside the audio player.
+// Audio must require explicit visitor activation.
+The name reflects how the project began: a group of friends sharing experiences and asking how they could make open source software more accessible.
+
+
+[[question]]
+== A question among friends
+
+An email in August 2024 brought a group of friends together.
+Their first workshop raised a question that still guides Miqësi: who gets a say in how technology is built?
+
+link:++{{< relref "/about/#founding-story" >}}++[Read the founding story]

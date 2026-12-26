@@ -1,0 +1,71 @@
+---
+title: About Miqësi
+description: Discover how Miqësi began, its vision for accessible open source software, and the people behind the project.
+---
+
+pass:[<span lang="sq">Miqësi</span>] (roughly “mee-chuh-SEE”) means friendship in Albanian.
+It began with a group of friends who cared about open source and accessibility.
+A question from their first workshop still guides the project: who gets a say in how technology is built?
+
+
+[[vision]]
+== Our vision
+
+____
+A future where everyone can use and benefit from open source software.
+____
+
+Technology should work for the people who rely on it, regardless of their abilities.
+Accessibility should be part of how software is designed, built, and improved, not something added as an afterthought.
+
+
+[[mission]]
+== Our mission
+
+____
+Miqësi brings people with different abilities and accessibility needs together with the people who build and maintain open source software.
+____
+
+By sharing experiences, identifying barriers, and testing solutions together, we help make software more accessible.
+We create opportunities for people to directly influence the tools they use and share what we learn so other open source communities can benefit too.
+
+
+[[founding-story]]
+== Our founding story
+
+In August 2024, Justin Wheeler emailed a group of friends to ask what they might build together.
+At their first team workshop, the conversation kept returning to open source, accessibility, and who gets a say in the technology people use.
+
+One example showed why participation mattered.
+Someone might discover a bug and then find that the reporting form itself was inaccessible.
+A project could lose both the report and the insight of the person best placed to explain what went wrong.
+
+Someone who uses a tool every day should have a say in what it does, how it works, and what changes next.
+That voice belongs in the conversation even when the person has never written a line of code.
+
+
+[[name]]
+== Why the name Miqësi?
+
+The friends chose the Albanian word pass:[<em lang="sq">Miqësi</em>], meaning friendship.
+All of the friends had shared experiences in Albania from several years of collaborating together around open source.
+Most importantly, it captured something they valued about working together.
+A friend could point out where an idea fell short, and the group could trust that person enough to ask a better question.
+
+Miqësi is pronounced roughly “mee-chuh-SEE.”
+// TODO: Add a locally recorded Albanian pronunciation of Miqësi.
+// Keep the written pronunciation and meaning alongside the audio player.
+// Audio must require explicit visitor activation.
+
+
+[[people]]
+== The people behind Miqësi
+
+Bee Padalkar, Jona Azizaj, Justin Wheeler, Smera Goel, Vipul Siddharth, and Wilfried Hounyo helped shape Miqësi.
+
+Bee, Jona, Justin, and Wilfried also helped organize the Accessibility DevRoom at FOSDEM, bringing people working on different parts of the same problem into conversation.
+
+The team remains curious about the experiences that never make it into a bug report.
+Those stories can reveal who gets to contribute, where a process breaks down, and what a project might try next.
+
+link:++{{< relref "/team" >}}++[Meet the team]

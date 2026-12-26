@@ -77,24 +77,28 @@ menu:
       name: home
       pageRef: /
       weight: 10
+    - identifier: about
+      name: about
+      pageRef: /about
+      weight: 20
     - identifier: team
       name: team
       pageRef: /team
-      weight: 20
+      weight: 30
     - identifier: blog
       name: blog
       pageRef: /blog
-      weight: 30
+      weight: 40
     - identifier: categories
       name: categories
       pageRef: /categories
       parent: blog
-      weight: 40
+      weight: 50
     - identifier: tags
       name: tags
       pageRef: /tags
       parent: blog
-      weight: 50
+      weight: 60
 
 
 # --- custom settings ---
@@ -103,24 +107,19 @@ params:
   color_mode: auto
   biography:
     name: Miqësi
-    tagline: ""
+    tagline: "Build without barriers"
     email: "example@example.com"
     first_online: 2024
-    knows_about: [
-      "a11y",
-      "accessibility",
-      "diversity",
-      "equity",
-      "Fedora Project",
-      "Free Software",
-      "inclusion",
-      "Linux",
-      "open source",
-      "Red Hat",
-      "Red Hat Enterprise Linux (RHEL)",
-      "RPM package management",
-      "user experience"
-    ]
+    knows_about:
+      - accessibility
+      - accessible technology
+      - assistive technology
+      - free software
+      - inclusive design
+      - open source
+      - open source communities
+      - software accessibility
+      - user experience
   colors:
     light:
       primary: "#AD1457"
@@ -132,7 +131,7 @@ params:
       secondary: "#F8F6F0"
       accent: "#33691E"
       background: "#121212"
-  description: Home of Project Miqësi.
+  description: Miqësi brings people who use, build, and maintain open source software together to make it accessible to everyone.
   fonts:
     default: Atkinson Hyperlegible Next
     default_weight: "400"
@@ -146,7 +145,7 @@ params:
     - /pages/logo.png
   favicon: /favicon.ico
   git_repo: https://github.com/miqesi/miqesi.org
-  taxonomy_exclude: ["footer", "projects", "team"]
+  taxonomy_exclude: ["footer"]
   hire_me: false
   social:
     github: miqesi
