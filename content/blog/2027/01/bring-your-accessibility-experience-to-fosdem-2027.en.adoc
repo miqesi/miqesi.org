@@ -1,0 +1,42 @@
+---
+title: "Bring your accessibility experience to FOSDEM 2027"
+date: 2027-01-06T08:00:00Z
+description: "Join Miqësi at the FOSDEM 2027 Accessibility DevRoom in Brussels on January 30 for talks on screen readers, live captions, and accessibility testing."
+categories:
+  - events
+tags:
+  - accessibility
+  - conferences
+  - fosdem
+  - open-source
+---
+
+What does the freedom to use, study, and change software look like for someone who uses a screen reader?
+The answer depends on decisions made across several technologies.
+An application describes its interface, a desktop environment passes that information along, and assistive technology makes it available to the person using it.
+Each part of that chain handles something different.
+FOSDEM’s first Accessibility DevRoom is a chance for the people who build and use those tools to compare what they know.
+
+FOSDEM 2027 takes place *January 30–31 in Brussels*.
+Miqësi team members Bee Padalkar, Jona Azizaj, Justin Wheeler, and Wilfried Hounyo are organizing the DevRoom alongside open source accessibility experts Thibaud Colas and Vijay Mathew.
+The DevRoom welcomes people who build open source software, people who encounter accessibility barriers firsthand, and people whose work connects the two.
+
+
+[[expect]]
+== What to expect
+
+The https://fosdem.org/2027/schedule/track/accessibility/[Accessibility DevRoom schedule] includes talks on live captioning for events, voice control on the Linux desktop, and making accessibility fixes easier to verify.
+Miqësi’s link:++{{< relref "/team/smera" >}}++[Smera Goel] will also speak about https://fosdem.org/2027/schedule/event/fosdem-2027-12618-not-just-a-token-gesture-building-accessible-design-systems-with-a-little-help-from-ai/[building accessible design systems].
+If you have ever tried to explain an accessibility bug that spans more than one project, bring that example to the conversation.
+
+
+[[join-us]]
+== Join us at FOSDEM
+
+The Accessibility DevRoom runs on *Saturday, January 30, from 10:30 to 14:25 local time* in https://fosdem.org/2027/schedule/room/k4401/[room K.4.401].
+Explore the https://fosdem.org/2027/[FOSDEM 2027 program] and come say hello.
+If you cannot attend in-person, all sessions will be recorded and live-streamed.
+
+Accessibility is also part of how we are planning the DevRoom itself.
+We requested a physically accessible room and are planning live captioning, thanks to support from GitHub's accessibility team.
+If you have a question about attending or a suggestion for making the DevRoom more accessible, email mailto:accessibility-devroom-manager@fosdem.org[the Accessibility DevRoom organizers].
