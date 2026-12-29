@@ -1,0 +1,61 @@
+---
+title: "Meet Miqësi, a project that started with friendship"
+date: 2026-12-30T08:00:00Z
+description: "Meet Miqësi, a project born from friendship that brings open source users and maintainers together to make software more accessible."
+categories:
+  - community
+tags:
+  - accessibility
+  - open-source
+---
+
+In August 2024, a group of friends started discussing their experiences in open source and how they wanted to give back.
+Three things kept coming up.
+They cared about open source.
+They cared about accessibility.
+And they cared about who gets a say in the technology people use every day.
+
+They chose the name _Miqësi_, the Albanian word for friendship.
+It describes something the group wants to carry into its work.
+A friend can say, “That didn’t work for me,” and trust that someone will be curious enough to ask what happened.
+
+
+[[tech-for-all]]
+== Making technology work for everyone
+
+Miqësi envisions a future in which people can shape the technology they rely on.
+Someone who uses a tool every day knows things about it that its builders may never see.
+That experience should count when a project decides what to fix, what to build, or whether a change actually helped.
+
+Imagine finding a bug in an open source project, taking the time to work out how to reproduce it, and then discovering that the reporting form is inaccessible.
+The project’s issue tracker stays quiet.
+On the other side of the screen is someone who could explain two things worth fixing.
+
+
+[[experiences-improvements]]
+== Turning experiences into improvements
+
+Miqësi brings people who use open source software together with the people who build and maintain it.
+In the case of that reporting form, the work could begin with a contributor showing a maintainer exactly where they got stuck.
+The two could try a change together.
+The contributor could then answer the question that matters most: _Can I report the original bug now?_
+
+Writing down what they tried gives another project a place to start.
+That is the kind of exchange Miqësi wants to make easier.
+
+
+[[people]]
+== The people behind Miqësi
+
+Bee Padalkar, Jona Azizaj, Justin Wheeler, Wilfried Hounyo, Smera Goel, and Kristi Progri are the people shaping Miqësi.
+This blog is one place the team will share what it learns.
+For now, the team would like to hear one story from you.
+
+
+[[share]]
+== Share your story
+
+*What is something you tried to do in an open source project that was harder than it needed to be?*
+The part that never made it into a bug report might be the most useful part to share.
+
+//TODO: Wilfried's form for the contact page: link:++{{< relref "/contact" >}}++[Share an experience with Miqësi]
